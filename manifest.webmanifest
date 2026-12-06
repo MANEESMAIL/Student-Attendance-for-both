@@ -1,0 +1,1 @@
+{"name": "Student Attendance Manager", "short_name": "Attendance", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f0f4f8", "theme_color": "#173d63", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
